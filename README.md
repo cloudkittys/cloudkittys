@@ -2,7 +2,7 @@
 <img src="https://64.media.tumblr.com/4af8616b6e4c716dd486abf8a7e604c0/28f95c95081a120a-ca/s1280x1920/6041f63bf03afe6347396883ebeafbf8f1201869.pnj" alt="banner"
 align="right">
 
-<h1>𝒹𝒾𝒶 𝒹𝓊𝒾𝓉!</h1>
+<h1>𝒹𝒾𝒶 𝒹𝓊𝒾𝓉 !</h1>
 <img src="https://i.postimg.cc/Gp6mMDwG/cutiora-pfp-border-image-20261222-202929.png" alt="rui kamishiro icon"
   height="250px" align="right">
     <p align="right">ᴍʏ ɴᴀᴍᴇ ɪꜱ ʙɪʀᴅɪᴇ..
