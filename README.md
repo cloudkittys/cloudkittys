@@ -17,10 +17,11 @@ align="right">
   </p>
 <img src="https://i.postimg.cc/4NvwsvWd/cutiora-pfp-border-image-20261222-203032.png" alt="bebe madoka magica icon"
   height="300px">
+  <img src="https://64.media.tumblr.com/4af8616b6e4c716dd486abf8a7e604c0/28f95c95081a120a-ca/s1280x1920/6041f63bf03afe6347396883ebeafbf8f1201869.pnj" alt="banner"
+align="right">
 <img src="https://i.postimg.cc/Rh5QzqfG/cutiora-pfp-border-image-20261222-203045.png" alt="grian minecraft icon"
   height="250px" align="right">
-<img src="https://64.media.tumblr.com/4af8616b6e4c716dd486abf8a7e604c0/28f95c95081a120a-ca/s1280x1920/6041f63bf03afe6347396883ebeafbf8f1201869.pnj" alt="banner"
-align="right">
+
   <p align="left">ᴅɴɪ ɪꜱ ᴛʜᴇ ʀᴇɢᴜʟᴀʀ
 
   + ɪᴡᴄ ᴡʜᴇɴ ᴛᴀʟᴋɪɴɢ ᴀʙᴏᴜᴛ ꜰɪʀᴇ ᴏʀ ʙᴜʀɴꜱ  ..ᴛʜᴀɴᴋ ʏᴏᴜ!
