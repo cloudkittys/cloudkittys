@@ -25,7 +25,7 @@ align="right">
 
   + ɪᴡᴄ ᴡʜᴇɴ ᴛᴀʟᴋɪɴɢ ᴀʙᴏᴜᴛ ꜰɪʀᴇ ᴏʀ ʙᴜʀɴꜱ  ..ᴛʜᴀɴᴋ ʏᴏᴜ!
   </p>
-  <img src="https://64.media.tumblr.com/4af8616b6e4c716dd486abf8a7e604c0/28f95c95081a120a-ca/s1280x1920/6041f63bf03afe6347396883ebeafbf8f1201869.pnj" alt="banner"
+  <img src="https://i.postimg.cc/JzMQYyck/Firefly.png" alt="banner"
 align="right">
 <img src="https://i.postimg.cc/vHv7pYmb/cutiora-pfp-border-image-20261222-203101.png" alt="usagi chiikawa icon"
   height="300px">
